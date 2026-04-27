@@ -3,7 +3,7 @@
 A simple and fun Android game where players try to find the imposter among them.
 
 ## About the App
-This app is built using **Kotlin** and **Jetpack Compose**.  
+This app is built using Kotlin and Jetpack Compose.  
 Players enter their names, and one of them is secretly chosen as the imposter.  
 Each player takes a turn to see their role, and then the game begins.
 
@@ -19,34 +19,24 @@ Each player takes a turn to see their role, and then the game begins.
 - Jetpack Compose  
 - Android Studio  
 
-## How to Run
-1. Clone or download the project  
-2. Open it in Android Studio  
-3. Run the app on an emulator or physical device  
+## Screenshots of the App
 
-## Screenshots
+<p align="center">
+  <img src="whoistheimpostergame_em/screenshots/witi_icon.png" width="120">
+</p>
 
-### Opening Screen
-![Opening Screen](screenshots/openingscreen.png)
+<p align="center">
+  <img src="whoistheimpostergame_em/screenshots/openingscreen.png" width="180">
+  <img src="whoistheimpostergame_em/screenshots/gamesettings.png" width="180">
+  <img src="whoistheimpostergame_em/screenshots/gameplay_roles.png" width="180">
+</p>
 
-### Game Settings
-![Game Settings](screenshots/gamesettings.png)
-
-### Gameplay Roles
-![Gameplay Roles](screenshots/gameplay_roles.png)
-
-### Gameplay Roles 2
-![Gameplay Roles 2](screenshots/gameplay_roles2.png)
-
-### End Screen
-![End Screen](screenshots/theend.png)
-
-### App Icon
-![App Icon](screenshots/witi_icon.png)
+<p align="center">
+  <img src="whoistheimpostergame_em/screenshots/gameplay_roles2.png" width="180">
+  <img src="whoistheimpostergame_em/screenshots/theend.png" width="180">
+</p>
 
 ## Authors
-- Elsa – [@yourusername](https://github.com/yourusername)  
-- Martina – [@martinausername](https://github.com/martinausername)
+- Elsa Murati – [@E000M](https://github.com/E000M)  
+- Martina Koci – [@martinakoci13-arch](https://github.com/martinakoci13-arch)
 
-## Notes
-This project was created as a school project.
