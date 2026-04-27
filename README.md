@@ -36,7 +36,7 @@ Each player takes a turn to see their role, and then the game begins.
   <img src="whoistheimpostergame_em/screenshots/theend.png" width="180">
 </p>
 
-## Authors
+## Contributors
 - Elsa Murati – [@E000M](https://github.com/E000M)  
 - Martina Koci – [@martinakoci13-arch](https://github.com/martinakoci13-arch)
 
